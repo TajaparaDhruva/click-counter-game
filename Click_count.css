@@ -1,0 +1,158 @@
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* BODY */
+body {
+    height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: Arial, Helvetica, sans-serif;
+    background: #f4f6f9;
+}
+
+/* CONTAINER */
+.container {
+    background: #ffffff;
+    width: 480px;
+    padding: 30px;
+    border-radius: 12px;
+    box-shadow: 0 10px 25px rgba(0,0,0,0.1);
+    text-align: center;
+}
+
+/* HEADING */
+h1 {
+    color: #333;
+    margin-bottom: 8px;
+}
+
+.subtitle {
+    color: #777;
+    margin-bottom: 25px;
+}
+
+/* SCORE SECTION */
+.score-section {
+    display: flex;
+    gap: 15px;
+    margin-bottom: 25px;
+}
+
+.score-box {
+    flex: 1;
+    background: #4a69bd;
+    color: white;
+    padding: 15px;
+    border-radius: 8px;
+}
+
+.score-box h2 {
+    font-size: 14px;
+    margin-bottom: 5px;
+}
+
+.score {
+    font-size: 28px;
+    font-weight: bold;
+}
+
+/* TIMER */
+.timer-section {
+    margin-bottom: 25px;
+}
+
+.timer-section h2 {
+    font-size: 16px;
+    margin-bottom: 5px;
+}
+
+.timer {
+    font-size: 32px;
+    font-weight: bold;
+    color: #4a69bd;
+}
+
+/* BUTTONS */
+.button-section {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+button {
+    padding: 10px;
+    border: none;
+    border-radius: 6px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+/* MAIN BUTTON */
+.click-btn {
+    background: #38ada9;
+    color: white;
+    font-size: 18px;
+    padding: 15px;
+}
+
+.click-btn:disabled {
+    background: #ccc;
+    cursor: not-allowed;
+}
+
+/* OTHER BUTTONS */
+.start-btn {
+    background: #4a69bd;
+    color: white;
+}
+
+.reset-btn {
+    background: #e55039;
+    color: white;
+}
+
+.pause-btn {
+    background: #f6b93b;
+}
+
+.resume-btn {
+    background: #78e08f;
+}
+
+/* HOVER */
+button:hover:not(:disabled) {
+    transform: translateY(-1px);
+    opacity: 0.9;
+}
+
+/* STATUS */
+.status-message {
+    margin-top: 20px;
+    padding: 10px;
+    background: #f1f2f6;
+    border-radius: 6px;
+    font-size: 14px;
+    color: #333;
+}
+
+/* MOBILE */
+@media (max-width: 500px) {
+    .container {
+        width: 90%;
+        padding: 20px;
+    }
+
+    .score {
+        font-size: 22px;
+    }
+
+    .timer {
+        font-size: 26px;
+    }
+}
